@@ -31,9 +31,10 @@ Mechatronics Engineering undergraduate building embedded systems, IoT, and USSD-
 Nigerian farmers lose **40% of their harvest** (about **₦5 trillion annually**), largely from lack of information in the 72 hours after harvest. HarvestIQ delivers that information over USSD: no smartphone, no internet, any phone.
 
 - 📱 Farmers dial `*384*14367#` for **live prices** from 6 major Nigerian markets
+- 🌍 **Multilingual:** menus, AI advice, and SMS alerts in **English, Hausa, Yoruba, and Igbo**
 - 🤖 **AI storage advice** from AWS Bedrock (Claude Haiku), plus **SMS price alerts**
 - 🏪 **Buyer dashboard** for traders to browse listings and post demand requests
-- ☁️ **Serverless on AWS** with **15/15 unit tests passing**
+- ☁️ **Serverless on AWS** with **28/28 tests passing**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
