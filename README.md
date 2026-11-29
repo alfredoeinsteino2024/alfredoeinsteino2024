@@ -46,7 +46,7 @@ Nigerian farmers lose **40% of their harvest** (about **₦5 trillion annually**
 [![Website](https://img.shields.io/badge/Website-Live-4CAF50?style=flat-square)](https://alfredoeinsteino2024.github.io/harvestiq)
 [![Dashboard](https://img.shields.io/badge/Buyer%20Dashboard-Live-2D6A2D?style=flat-square)](https://alfredoeinsteino2024.github.io/harvestiq/buyer-dashboard.html)
 [![Cooperative App](https://img.shields.io/badge/Cooperative%20App-Live-2D6A2D?style=flat-square)](https://harvestiquser.ai.studio/)
-[![Demo](https://img.shields.io/badge/Demo%20Video-Loom-625DF5?style=flat-square&logo=loom)](https://www.loom.com/share/80ed99dd5a3d4274bf682c34fc8fcbaa)
+[![Demo](https://img.shields.io/badge/Demo%20Video-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/KFgSVU97c7E)
 
 ---
 
