@@ -11,7 +11,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-alfredoeinsteino2024-181717?style=flat-square&logo=github)](https://github.com/alfredoeinsteino2024)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-toluwanimialfred-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/toluwanimialfred/)
 [![X](https://img.shields.io/badge/X-AlfredFadipe-000000?style=flat-square&logo=x)](https://x.com/AlfredFadipe)
-[![HarvestIQ](https://img.shields.io/badge/HarvestIQ-Live%20Product-4CAF50?style=flat-square)](https://alfredoeinsteino2024.github.io/harvestiq)
+[![HarvestIQ](https://img.shields.io/badge/HarvestIQ-Prototype-4CAF50?style=flat-square)](https://alfredoeinsteino2024.github.io/harvestiq)
 [![Email](https://img.shields.io/badge/Email-alfredfadipe09@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alfredfadipe09@gmail.com)
 
 </div>
@@ -26,11 +26,11 @@ Mechatronics Engineering undergraduate building embedded systems, IoT, and USSD-
 
 ## 🌾 Featured: HarvestIQ
 
-> **Postharvest Intelligence for Nigerian Smallholder Farmers — Live on AWS**
+> **Postharvest Intelligence for Nigerian Smallholder Farmers — Prototype on AWS**
 
-Nigerian farmers lose **40% of their harvest** (about **₦5 trillion annually**), largely from lack of information in the 72 hours after harvest. HarvestIQ delivers that information over USSD: no smartphone, no internet, any phone.
+Nigerian farmers lose part of their harvest after it is picked, often for lack of price and storage information. HarvestIQ delivers that information over USSD: no smartphone, no internet, any phone.
 
-- 📱 Farmers dial `*384*14367#` for **live prices** from 6 major Nigerian markets
+- 📱 Farmers dial `*384*14367#` for **market prices** from 6 major Nigerian markets (simulated data in the prototype)
 - 🌍 **Multilingual:** menus, AI advice, and SMS alerts in **English, Hausa, Yoruba, and Igbo**
 - 🤖 **AI storage advice** from AWS Bedrock (Claude Haiku), plus **SMS price alerts**
 - 🏪 **Buyer dashboard** for traders to browse listings and post demand requests
